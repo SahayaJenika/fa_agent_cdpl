@@ -1,0 +1,50 @@
+# FA-Agent Configuration
+device: auto   # auto = use GPU if available, else CPU. Options: auto, cuda, cpu
+
+model:
+  state_dim: 393
+  action_dim: 400
+  hidden_dim: 512          # was 256 — bigger network for complex 393-dim state / 400-dim action space
+
+training:
+  discount_factor: 0.99
+  initial_lr: 0.0005       # was 0.001 — lower LR for more stable updates
+  lr_decay: 0.9995         # was 0.999 — slower LR decay
+  lr_decay_steps: 1000
+  batch_size: 64           # was 32 — larger batches give more stable gradient signal
+  target_update_freq: 200
+  epsilon_start: 1.0
+  epsilon_end: 0.1
+  epsilon_decay: 0.999     # was 0.995 — slower decay, exploration now lasts ~2300 episodes
+
+buffers:
+  current_buffer_size: 8000  # Dn
+  old_buffer_size: 10000     # Do
+  power_decay_coeff: 1.0    # b coefficient
+
+experiment:
+  num_episodes: 25000
+  update_freq: 1            # was 200 — train every episode for faster feedback
+  update_epochs: 5          # was 500 — fewer epochs per update but runs every episode
+  warmup_episodes: 2000     # was 1000 — more diverse buffer before training starts
+  eval_freq: 1000           # Evaluate every N episodes
+  early_stop_threshold: 0.85
+  early_stop_patience: 3
+
+tasks:
+  domains: ["restaurant", "hotel", "attraction", "train", "taxi", "hospital"]
+  task_orders:
+    A: ["restaurant", "hotel", "attraction", "train", "taxi", "hospital"]
+    B: ["taxi", "restaurant", "hotel", "hospital", "train", "attraction"]
+    C: ["hotel", "taxi", "restaurant", "hospital", "attraction", "train"]
+
+logging:
+  log_dir: "logs"
+  tensorboard: true
+  checkpoint_freq: 5000
+  save_dir: "outputs"
+
+paths:
+  data_dir: "data/multiwoz"
+  config_dir: "config"
+  model_dir: "outputs"

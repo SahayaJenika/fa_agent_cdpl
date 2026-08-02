@@ -1,0 +1,58 @@
+2026-06-26 15:37:14,698 - INFO - Starting FA-Agent training with task order: A
+2026-06-26 15:37:14,699 - INFO - Device: cpu
+2026-06-26 15:37:14,701 - INFO - Configuration: {'device': 'auto', 'model': {'state_dim': 393, 'action_dim': 400, 'hidden_dim': 512}, 'training': {'discount_factor': 0.99, 'initial_lr': 0.0005, 'lr_decay': 0.9995, 'lr_decay_steps': 1000, 'batch_size': 64, 'target_update_freq': 200, 'epsilon_start': 1.0, 'epsilon_end': 0.1, 'epsilon_decay': 0.999}, 'buffers': {'current_buffer_size': 8000, 'old_buffer_size': 10000, 'power_decay_coeff': 1.0}, 'experiment': {'num_episodes': 25000, 'update_freq': 1, 'update_epochs': 5, 'warmup_episodes': 2000, 'eval_freq': 1000, 'early_stop_threshold': 0.85, 'early_stop_patience': 3}, 'tasks': {'domains': ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital'], 'task_orders': {'A': ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital'], 'B': ['taxi', 'restaurant', 'hotel', 'hospital', 'train', 'attraction'], 'C': ['hotel', 'taxi', 'restaurant', 'hospital', 'attraction', 'train']}}, 'logging': {'log_dir': 'logs', 'tensorboard': True, 'checkpoint_freq': 5000, 'save_dir': 'outputs'}, 'paths': {'data_dir': 'data/multiwoz', 'config_dir': 'config', 'model_dir': 'outputs'}}
+2026-06-26 15:37:17,200 - INFO - Training on 6 tasks: ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital']
+2026-06-26 15:37:17,200 - INFO - === Training on Task 0: restaurant ===
+2026-06-26 15:37:17,200 - INFO - Warm-up phase: 2000 episodes
+2026-06-26 15:37:17,996 - INFO - Episode 0: restaurant success_rate = 0.000
+2026-06-26 15:37:20,363 - INFO - Starting FA-Agent training with task order: A
+2026-06-26 15:37:20,364 - INFO - Device: cpu
+2026-06-26 15:37:20,364 - INFO - Configuration: {'device': 'auto', 'model': {'state_dim': 393, 'action_dim': 400, 'hidden_dim': 512}, 'training': {'discount_factor': 0.99, 'initial_lr': 0.0005, 'lr_decay': 0.9995, 'lr_decay_steps': 1000, 'batch_size': 64, 'target_update_freq': 200, 'epsilon_start': 1.0, 'epsilon_end': 0.1, 'epsilon_decay': 0.999}, 'buffers': {'current_buffer_size': 8000, 'old_buffer_size': 10000, 'power_decay_coeff': 1.0}, 'experiment': {'num_episodes': 25000, 'update_freq': 1, 'update_epochs': 5, 'warmup_episodes': 2000, 'eval_freq': 1000, 'early_stop_threshold': 0.85, 'early_stop_patience': 3}, 'tasks': {'domains': ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital'], 'task_orders': {'A': ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital'], 'B': ['taxi', 'restaurant', 'hotel', 'hospital', 'train', 'attraction'], 'C': ['hotel', 'taxi', 'restaurant', 'hospital', 'attraction', 'train']}}, 'logging': {'log_dir': 'logs', 'tensorboard': True, 'checkpoint_freq': 5000, 'save_dir': 'outputs'}, 'paths': {'data_dir': 'data/multiwoz', 'config_dir': 'config', 'model_dir': 'outputs'}}
+2026-06-26 15:37:20,604 - INFO - Training on 6 tasks: ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital']
+2026-06-26 15:37:20,605 - INFO - === Training on Task 0: restaurant ===
+2026-06-26 15:37:20,605 - INFO - Warm-up phase: 2000 episodes
+2026-06-26 15:37:22,492 - INFO - Episode 0: restaurant success_rate = 0.000
+2026-06-26 15:39:17,429 - INFO - Episode 1000: restaurant success_rate = 0.180
+2026-06-26 15:39:20,393 - INFO - Episode 1000: restaurant success_rate = 0.160
+2026-06-26 15:41:29,522 - INFO - Episode 2000: restaurant success_rate = 0.040
+2026-06-26 15:41:30,052 - INFO - Episode 2000: restaurant success_rate = 0.040
+2026-06-26 15:42:28,209 - INFO - Starting FA-Agent training with task order: A
+2026-06-26 15:42:28,211 - INFO - Device: cpu
+2026-06-26 15:42:28,335 - INFO - Configuration: {'device': 'auto', 'model': {'state_dim': 393, 'action_dim': 400, 'hidden_dim': 512}, 'training': {'discount_factor': 0.99, 'initial_lr': 0.0005, 'lr_decay': 0.9995, 'lr_decay_steps': 1000, 'batch_size': 64, 'target_update_freq': 200, 'epsilon_start': 1.0, 'epsilon_end': 0.1, 'epsilon_decay': 0.999}, 'buffers': {'current_buffer_size': 8000, 'old_buffer_size': 10000, 'power_decay_coeff': 1.0}, 'experiment': {'num_episodes': 25000, 'update_freq': 1, 'update_epochs': 5, 'warmup_episodes': 2000, 'eval_freq': 1000, 'early_stop_threshold': 0.85, 'early_stop_patience': 3}, 'tasks': {'domains': ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital'], 'task_orders': {'A': ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital'], 'B': ['taxi', 'restaurant', 'hotel', 'hospital', 'train', 'attraction'], 'C': ['hotel', 'taxi', 'restaurant', 'hospital', 'attraction', 'train']}}, 'logging': {'log_dir': 'logs', 'tensorboard': True, 'checkpoint_freq': 5000, 'save_dir': 'outputs'}, 'paths': {'data_dir': 'data/multiwoz', 'config_dir': 'config', 'model_dir': 'outputs'}}
+2026-06-26 15:42:28,634 - INFO - Training on 6 tasks: ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital']
+2026-06-26 15:42:28,635 - INFO - === Training on Task 0: restaurant ===
+2026-06-26 15:42:28,635 - INFO - Warm-up phase: 2000 episodes
+2026-06-26 15:42:30,903 - INFO - Episode 0: restaurant success_rate = 0.000
+2026-06-26 15:42:33,150 - INFO - Starting FA-Agent training with task order: B
+2026-06-26 15:42:33,151 - INFO - Device: cpu
+2026-06-26 15:42:33,152 - INFO - Configuration: {'device': 'auto', 'model': {'state_dim': 393, 'action_dim': 400, 'hidden_dim': 512}, 'training': {'discount_factor': 0.99, 'initial_lr': 0.0005, 'lr_decay': 0.9995, 'lr_decay_steps': 1000, 'batch_size': 64, 'target_update_freq': 200, 'epsilon_start': 1.0, 'epsilon_end': 0.1, 'epsilon_decay': 0.999}, 'buffers': {'current_buffer_size': 8000, 'old_buffer_size': 10000, 'power_decay_coeff': 1.0}, 'experiment': {'num_episodes': 25000, 'update_freq': 1, 'update_epochs': 5, 'warmup_episodes': 2000, 'eval_freq': 1000, 'early_stop_threshold': 0.85, 'early_stop_patience': 3}, 'tasks': {'domains': ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital'], 'task_orders': {'A': ['restaurant', 'hotel', 'attraction', 'train', 'taxi', 'hospital'], 'B': ['taxi', 'restaurant', 'hotel', 'hospital', 'train', 'attraction'], 'C': ['hotel', 'taxi', 'restaurant', 'hospital', 'attraction', 'train']}}, 'logging': {'log_dir': 'logs', 'tensorboard': True, 'checkpoint_freq': 5000, 'save_dir': 'outputs'}, 'paths': {'data_dir': 'data/multiwoz', 'config_dir': 'config', 'model_dir': 'outputs'}}
+2026-06-26 15:42:33,629 - INFO - Training on 6 tasks: ['taxi', 'restaurant', 'hotel', 'hospital', 'train', 'attraction']
+2026-06-26 15:42:33,630 - INFO - === Training on Task 0: taxi ===
+2026-06-26 15:42:33,631 - INFO - Warm-up phase: 2000 episodes
+2026-06-26 15:42:36,668 - INFO - Episode 0: taxi success_rate = 0.000
+2026-06-26 15:44:57,184 - INFO - Episode 3000: restaurant success_rate = 0.060
+2026-06-26 15:44:59,507 - INFO - Episode 3000: restaurant success_rate = 0.080
+2026-06-26 15:46:15,345 - INFO - Episode 1000: taxi success_rate = 0.040
+2026-06-26 15:46:20,512 - INFO - Episode 1000: restaurant success_rate = 0.240
+2026-06-26 15:48:50,143 - INFO - Episode 4000: restaurant success_rate = 0.120
+2026-06-26 15:48:54,679 - INFO - Episode 4000: restaurant success_rate = 0.000
+2026-06-26 15:49:56,883 - INFO - Episode 2000: taxi success_rate = 0.020
+2026-06-26 15:50:04,921 - INFO - Episode 2000: restaurant success_rate = 0.080
+2026-06-26 15:52:22,788 - INFO - Episode 5000: restaurant success_rate = 0.040
+2026-06-26 15:52:31,444 - INFO - Episode 5000: restaurant success_rate = 0.000
+2026-06-26 15:53:35,199 - INFO - Episode 3000: taxi success_rate = 0.040
+2026-06-26 15:53:46,065 - INFO - Episode 3000: restaurant success_rate = 0.000
+2026-06-26 15:55:51,748 - INFO - Episode 6000: restaurant success_rate = 0.040
+2026-06-26 15:56:03,037 - INFO - Episode 6000: restaurant success_rate = 0.000
+2026-06-26 15:56:59,312 - INFO - Episode 4000: taxi success_rate = 0.000
+2026-06-26 15:57:12,303 - INFO - Episode 4000: restaurant success_rate = 0.000
+2026-06-26 15:59:15,516 - INFO - Episode 7000: restaurant success_rate = 0.140
+2026-06-26 15:59:28,848 - INFO - Episode 7000: restaurant success_rate = 0.040
+2026-06-26 16:00:25,602 - INFO - Episode 5000: taxi success_rate = 0.000
+2026-06-26 16:00:46,238 - INFO - Episode 5000: restaurant success_rate = 0.000
+2026-06-26 16:02:59,016 - INFO - Episode 8000: restaurant success_rate = 0.060
+2026-06-26 16:03:15,489 - INFO - Episode 8000: restaurant success_rate = 0.060
+2026-06-26 16:04:13,545 - INFO - Episode 6000: taxi success_rate = 0.000
+2026-06-26 16:04:33,535 - INFO - Episode 6000: restaurant success_rate = 0.020
+2026-06-26 16:06:28,841 - INFO - Episode 9000: restaurant success_rate = 0.140
+2026-06-26 16:06:45,780 - INFO - Episode 9000: restaurant success_rate = 0.000
